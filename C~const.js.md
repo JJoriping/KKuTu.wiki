@@ -27,7 +27,7 @@
 | CATEGORIES | 배열[ 문자열 ] | 아이템의 분류 |
 | AVAIL_EQUIP | 배열[ 문자열 ] | 장착 가능한 아이템 유형 |
 | GROUPS | JSON{ *분류*: 배열[ 문자열 ] } | 각 *분류*에 포함되는 유형의 목록 |
-| RULE | JSON{ *유형*: JSON{ ...<sup>1</sup> } } | 각 *유형*에 해당하는 [[게임 유형 속성|C~const.js~RULE]] |
+| RULE | JSON{ *유형*: JSON{ ... } } | 각 *유형*에 해당하는 [[게임 유형 속성|C~const.js~RULE]] |
 | GAME_TYPE | 배열[ 문자열 ] | 게임 유형 식별자 배열 |
 | EXAMPLE_TITLE | JSON{ *언어*: 문자열 } | 각 *언어*에 해당하는 기본 제시어 |
 | INIT_SOUNDS | 배열[ 문자열 ] | 한글 초성 목록 |
