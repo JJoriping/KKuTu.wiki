@@ -27,7 +27,7 @@
 | CATEGORIES | 배열[ 문자열 ] | 아이템의 분류 |
 | AVAIL_EQUIP | 배열[ 문자열 ] | 장착 가능한 아이템 유형 |
 | GROUPS | JSON{ *분류*: 배열[ 문자열 ] } | 각 *분류*에 포함되는 유형의 목록 |
-| RULE | JSON{ *유형*: JSON{ ...<sup>1</sup> } } | 각 *유형*에 해당하는 게임 유형에 대한 속성 |
+| RULE | JSON{ *유형*: JSON{ ...<sup>1</sup> } } | 각 *유형*에 해당하는 [[게임 유형 속성|C~const.js~RULE]] |
 | GAME_TYPE | 배열[ 문자열 ] | 게임 유형 식별자 배열 |
 | EXAMPLE_TITLE | JSON{ *언어*: 문자열 } | 각 *언어*에 해당하는 기본 제시어 |
 | INIT_SOUNDS | 배열[ 문자열 ] | 한글 초성 목록 |
@@ -53,4 +53,4 @@
 | getPreScore | <li>`text`: 문자열 - 입력한 값</li><li>`chain`: 숫자 - 체인</li><li>`tr`: 숫자 - 남은 턴 제한 시간(0에서 1)</li> | 숫자 | 베이스 점수를 구합니다. |
 | getPenalty | <li>`chain`: 숫자 - 체인</li><li>`score`: 숫자 - 대상 사용자의 점수</li> | 숫자 | 대상 사용자가 획득할 벌칙 점수(음수)를 구합니다. |
 | WP_REWARD | | 숫자 | 단어 추가에 대한 보상 경험치를 구합니다. |
-| getRule | <li>`mode`: 숫자 - 게임 유형 번호</li> | JSON | 게임 유형 속성 정보를 구합니다. |
+| getRule | <li>`mode`: 숫자 - 게임 유형 번호</li> | JSON | [[게임 유형 속성|C~const.js~RULE]] 정보를 구합니다. |
