@@ -11,7 +11,7 @@
 | 이름 | 자료형 | 설명 |
 |:----:|--------|------|
 | .KKUTU_MAX | 숫자 | 한 서버에 접속할 수 있는 최대 클라이언트 수 |
-| .MAIN_PORTS | 숫자 | [[S~global.json]]의 `MAIN_PORTS` |
+| .MAIN_PORTS | 숫자 | [[global.json|S~global.json]]의 `MAIN_PORTS` |
 | .TEST_PORT | 숫자 | 테스트 서버의 포트 |
 | .SPAM_CLEAR_DELAY | 숫자 | 도배 카운트가 초기화되기까지 필요한 시간(밀리초) |
 | .SPAM_ADD_DELAY | 숫자 | 도배 카운트가 오르기 위해 필요한 시간(밀리초) |
