@@ -31,4 +31,4 @@
 
 ## 관련 문서
 
-* [[Agent|S~collection~Agent]]
+* [[Agent|S~collection.js~Agent]]
