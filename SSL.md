@@ -23,13 +23,13 @@ SSL 인증서를 받아주세요. [Let's Encrypt](https://letsencrypt.org/) 같�
 }
 ```
  * "IS_SECURED": 보안연결을 사용하려면 여기를 true로 설정하세요.
- * "isPFX": pfx인증서라면 이것을 true로 설정하세요.
- * "isCA": CA Bundle 인증서를 사용한다면 이것을 true로 설정하세요.
+ * "isPFX": pfx 인증서라면 이것을 true로 설정하세요.
+ * "isCA": CA Bundle 인증서라면 이것을 true로 설정하세요.
 
 ## 적용
 * 끄투 서버를 재시작하면 보안연결이 적용됩니다.
 
 ## 주의사항
-* **SSL 인증서는 다른 곳에 유출되서는 안됩니다. `Server/lib/Web/public/` 등 외부에서 접근이 가능한 폴더에는 절대로 SSL 인증서를 저장하여서는 안됩니다.**
+* **SSL 인증서는 다른 곳에 유출 돼서는 안 됩니다. `Server/lib/Web/public/` 등 외부에서 접근이 가능한 폴더에는 절대로 SSL 인증서를 저장하여서는 안됩니다.**
 * Windows의 경우 폴더를 `\` 로 나타냅니다. 하지만 `\`가 JSON에서는 escape 문자로 사용됩니다. 모든 `\`는 `\\`로 바꾸어 주셔야 합니다.
 예시: `C:\ssl\cert.pem` 의 경우, `C:\\ssl\\cert.pem` 으로 바꿔주면 됩니다. 이 사항은 리눅스에서도 폴더 이름에 `\`가 들어갈 경우에는 같은 방식으로 바꿔주시면 됩니다.
