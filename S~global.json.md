@@ -25,7 +25,7 @@ JSON 문법에 맞게 작성하여야 합니다.
 | GOOGLE_RECAPTCHA_SITE_KEY | 문자열 | 캡챠의 사이트 키. |
 | GOOGLE_RECAPTCHA_SECRET_KEY | 문자열 | 캡챠의 시크릿 키. |
 | IS_SECURED | 불 | SSL 인증서 사용 여부. |
-| SSL_OPTIONS | 문자열/불 | SSL 인증서 정보. |
+| SSL_OPTIONS | 배열<문자열 또는 불불> | SSL 인증서 정보. |
 | PRIVKEY | 문자열 | SSL 인증서의 Private Key의 경로. |
 | CERT | 문자열 | 끄투 서버의 SSL 인증서. |
 | CA | 문자열 | SSL 인증 기관의 SSL 인증서. |
