@@ -11,7 +11,7 @@
 | 이름 | 자료형 | 설명 |
 |:----:|--------|------|
 | .KKUTU_MAX | 숫자 | 한 서버에 접속할 수 있는 최대 클라이언트 수 |
-| .MAIN_PORTS | 숫자 | [[global.json|S~global.json]]의 `MAIN_PORTS` |
+| .MAIN_PORTS | 숫자 | [[global.json\|S~global.json]]의 `MAIN_PORTS` |
 | .TEST_PORT | 숫자 | 테스트 서버의 포트 |
 | .SPAM_CLEAR_DELAY | 숫자 | 도배 카운트가 초기화되기까지 필요한 시간(밀리초) |
 | .SPAM_ADD_DELAY | 숫자 | 도배 카운트가 오르기 위해 필요한 시간(밀리초) |
@@ -51,4 +51,4 @@
 | .getPreScore | `text`: 문자열 - 입력한 값<br>`chain`: 숫자 - 체인<br>`tr`: 숫자 - 남은 턴 제한 시간(0에서 1) | 숫자 | 베이스 점수를 구합니다. |
 | .getPenalty | `chain`: 숫자 - 체인<br>`score`: 숫자 - 대상 사용자의 점수 | 숫자 | 대상 사용자가 획득할 벌칙 점수(음수)를 구합니다. |
 | .WP_REWARD | | 숫자 | 단어 추가에 대한 보상 경험치를 구합니다. |
-| .getRule | `mode`: 숫자 - 게임 유형 번호 | JSON | [[게임 유형 속성|C~const.js~RULE]] 정보를 구합니다. |
+| .getRule | `mode`: 숫자 - 게임 유형 번호 | JSON | [[게임 유형 속성\|C~const.js\~RULE]] 정보를 구합니다. |
